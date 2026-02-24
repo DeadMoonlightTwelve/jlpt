@@ -1,0 +1,10 @@
+{
+  "syntaxHighlightingDisabled": false,
+  "autoUpdatesChannel": "latest",
+  "enabledPlugins": {
+  },
+  "statusLine": {
+    "type": "command",
+    "command": "python statusline-command.py"
+  }
+}

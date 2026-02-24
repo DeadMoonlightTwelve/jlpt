@@ -1,0 +1,5 @@
+# Build outputs
+output/
+
+# Claude session transcripts
+*.jsonl

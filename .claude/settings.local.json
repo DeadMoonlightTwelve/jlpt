@@ -1,0 +1,31 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"C:\\\\Program Files\\\\flutter\\\\bin\\\\flutter.bat\" test:*)",
+      "Bash(\"C:\\\\Program Files\\\\flutter\\\\bin\\\\flutter.bat\" test test/unit/models/ test/unit/repositories/word_repository_test.dart)",
+      "Bash(cmd.exe /c \"reg query HKLM\\\\SOFTWARE\\\\Microsoft\\\\Windows\\\\CurrentVersion\\\\AppModelUnlock /v AllowDevelopmentWithoutDevLicense\")",
+      "Bash(\"C:\\\\Program Files\\\\flutter\\\\bin\\\\flutter.bat\" config --list)",
+      "Bash(cmd.exe /c \"set FLUTTER_TEST_LOW_POWER=true && \"\"C:\\\\Program Files\\\\flutter\\\\bin\\\\flutter.bat\"\" test test/unit/models/word_test.dart\")",
+      "Bash(TEMP=\"C:\\\\tmp\\\\flutter_test\" TMP=\"C:\\\\tmp\\\\flutter_test\" \"C:\\\\Program Files\\\\flutter\\\\bin\\\\flutter.bat\" test:*)",
+      "WebFetch(domain:github.com)",
+      "Bash(curl:*)",
+      "Bash(python -c:*)",
+      "WebSearch",
+      "Bash(python tools/build_database.py:*)",
+      "Bash(\"C:\\\\Program Files\\\\flutter\\\\bin\\\\flutter.bat\" analyze)",
+      "Bash(\"C:\\\\Program Files\\\\flutter\\\\bin\\\\flutter.bat\" test test/unit/algorithms/sm2_algorithm_test.dart)",
+      "Bash(\"C:\\\\Program Files\\\\flutter\\\\bin\\\\flutter.bat\" test test/unit/repositories/review_repository_test.dart test/unit/services/study_session_service_test.dart)",
+      "Bash(\"C:\\\\Program Files\\\\flutter\\\\bin\\\\flutter.bat\" test test/widget/screens/home_screen_test.dart)",
+      "Bash(\"C:\\\\Program Files\\\\flutter\\\\bin\\\\flutter.bat\" test test/unit/services/statistics_service_test.dart)",
+      "Bash(\"C:\\\\Program Files\\\\flutter\\\\bin\\\\flutter.bat\" test test/unit/services/statistics_service_test.dart test/widget/screens/word_list_screen_test.dart test/widget/screens/statistics_screen_test.dart)",
+      "Bash(\"C:\\\\Program Files\\\\flutter\\\\bin\\\\flutter.bat\" test test/unit/repositories/settings_repository_test.dart)",
+      "Bash(\"C:/Program Files/flutter/bin/flutter.bat\" test test/unit/services/ad_service_test.dart test/unit/services/purchase_service_test.dart)",
+      "Bash(cd:*)",
+      "Bash(tail:*)",
+      "Bash(grep:*)",
+      "Bash(powershell:*)",
+      "Bash(C:/Android/Sdk/platform-tools/adb.exe pair:*)",
+      "Bash(cd C:/Git/jlpt && git remote add origin https://github.com/DeadMoonlightTwelve/jlpt.git 2>&1)"
+    ]
+  }
+}
